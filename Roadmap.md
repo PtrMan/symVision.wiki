@@ -2,6 +2,7 @@
 # 0.2.X
 
 * dealing with overlapping objects inside the same region proposal
+* dealing with objectsof Different size
 * handling of lines etc with convolution
 
 # 0.2.20
