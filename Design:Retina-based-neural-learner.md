@@ -3,7 +3,7 @@ The microfovea is inspired by the structure of a real fovea in human vision.
 
 >       ===> UL prototype learner with microfovea ===> SL prototpe learner
 > R A W                                                   ^
->       ===> UL prototype learner -------------category---+
+>       ===\> UL prototype learner -------------category---+
 
 # dev stage 1 (**IMPLEMENTED**)
 * model has retina with a focal point
