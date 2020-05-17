@@ -1,9 +1,9 @@
 Raw pixel data is processed with convolution by a edge kernel. The result is then fed into a unsupervised prototype based leaner with a microfovea structure. The output of that is fed into another supervised prototype based learner to learn the basic category. The category is determined with by the label from a unsupervised prototype learner.
 The microfovea is inspired by the structure of a real fovea in human vision.
 
->       ===> UL prototype learner with microfovea ===> SL prototpe learner
-> R A W                                                   ^
->       ===\> UL prototype learner -------------category---+
+`      ===> UL prototype learner with microfovea ===> SL prototpe learner`
+` R A W                                                    ^`
+`       ===\> UL prototype learner -------------category---+`
 
 # dev stage 1 (**IMPLEMENTED**)
 * model has retina with a focal point
